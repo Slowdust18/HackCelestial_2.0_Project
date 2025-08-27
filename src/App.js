@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import MainButtons from "./components/MainButtons";
 import LoginPage from "./components/LoginPage";
 import MapPage from "./components/MapPage";
+import ComplaintPage from "./components/ComplaintPage";
 import "./App.css";
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
         <Routes>
           <Route path="/" element={<MainButtons isLoggedIn={isLoggedIn} />} />
           <Route path="/login" element={<LoginPage setIsLoggedIn={setIsLoggedIn} />} />
+          <Route path="/complaint" element={<ComplaintPage />} />
           <Route path="/map" element={<MapPage />} />
         </Routes>
 

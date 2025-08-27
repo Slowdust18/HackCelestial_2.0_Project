@@ -29,6 +29,10 @@ function MainButtons({ isLoggedIn }) {
       >
         Report Issue
       </button>
+      <button style={buttonStyle} onClick={() => navigate("/complaint")}>
+        Submit Complaint
+       </button>
+
 
       <button style={buttonStyle} onClick={() => navigate("/login")}>
         User Login
